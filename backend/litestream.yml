@@ -1,0 +1,6 @@
+# backend/litestream.yml
+# Set the bucket name at deploy time via env: LITESTREAM_BUCKET
+dbs:
+  - path: /tmp/app.db
+    replicas:
+      - url: gcs://${LITESTREAM_BUCKET}/sqlite/app.db
